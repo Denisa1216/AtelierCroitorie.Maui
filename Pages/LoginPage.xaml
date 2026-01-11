@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="AtelierCroitorie.Maui.Pages.LoginPage"
+             Title="LoginPage">
+    <VerticalStackLayout Padding="20" Spacing="12">
+
+        <Label Text="Atelier de Croitorie"
+               FontSize="24"
+               FontAttributes="Bold"
+               HorizontalOptions="Center"/>
+
+        <Label Text="Autentificare client" FontAttributes="Bold"/>
+
+        <Entry x:Name="EmailEntry"
+               Placeholder="Email"
+               Keyboard="Email" />
+
+        <Entry x:Name="PasswordEntry"
+               Placeholder="Parolă"
+               IsPassword="True" />
+
+        <Button Text="Login" Clicked="OnLoginClicked" />
+
+        <Label x:Name="ErrorLabel"
+               TextColor="Red"
+               IsVisible="False" />
+
+        <Label Text="Cont demo:"
+               Margin="0,10,0,0"
+               FontAttributes="Bold"/>
+
+        <Label Text="Email: client@test.com" />
+        <Label Text="Parolă: 1234" />
+
+    </VerticalStackLayout>
+</ContentPage>

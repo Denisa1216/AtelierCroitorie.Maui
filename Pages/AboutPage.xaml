@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="AtelierCroitorie.Maui.Pages.AboutPage"
+             Title="AboutPage">
+    <VerticalStackLayout Padding="20" Spacing="12">
+
+            <Label Text="Atelier de Croitorie"
+               FontSize="24"
+               FontAttributes="Bold"
+               HorizontalOptions="Center"/>
+
+            <Label Text="Atelierul nostru oferă servicii de croitorie personalizată, adaptate nevoilor fiecărui client."
+               FontSize="14"/>
+
+            <Label Text="Realizăm haine la comandă, ajustări, reparații și modificări vestimentare, folosind materiale de calitate și atenție la detalii."
+               FontSize="14"/>
+        
+        
+        <Button Text="Logout" Clicked="OnLogoutClicked" />
+        
+
+        </VerticalStackLayout>
+</ContentPage>
